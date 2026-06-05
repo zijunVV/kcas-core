@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Capital Investing"
+  short_description: "KCAS V3 capital allocation analysis"
+  default_prompt: "Use $knowledge-capital-investing to analyze an asset with KCAS V3 and decide whether capital should be allocated there versus alternatives."

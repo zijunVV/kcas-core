@@ -1,0 +1,33 @@
+{
+  "asset": "Example Asset",
+  "asset_type": "public company",
+  "company": "Example Company",
+  "ticker": "EXM",
+  "exchange": "NYSE",
+  "primary_exposure": "AI Infrastructure",
+  "investment_horizon": "5-10 years",
+  "investor_profile": "long-term quality growth investor",
+  "portfolio_context": "evaluating whether to allocate incremental capital versus peers, cash, or index funds",
+  "main_question": "Should capital, time, attention, or resources be allocated to this asset versus alternatives?",
+  "materials": {
+    "latest_filing": null,
+    "earnings_transcript": null,
+    "investor_presentation": null,
+    "current_price_market_cap": null,
+    "valuation_data": null,
+    "consensus_estimates": null,
+    "capital_flow_data": null,
+    "insider_transactions": null,
+    "short_interest": null,
+    "analyst_revisions": null,
+    "peer_set": null,
+    "alternative_opportunities": null
+  },
+  "constraints": [
+    "Do not make short-term price predictions",
+    "Flag missing current market data",
+    "Separate facts, interpretations, and assumptions",
+    "Separate asset quality from investment attractiveness",
+    "Prioritize opportunity cost and capital allocation"
+  ]
+}
