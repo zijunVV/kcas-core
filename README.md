@@ -4,7 +4,7 @@
 >
 > Part of the four-part **KCAS ecosystem**: **create** (KCAB OS) → **evaluate** (Core) → **research** (Research) → **allocate** (Portfolio).
 
-Knowledge Capital Allocation System Core
+Knowledge Capital Asset System — Core
 
 KCAS Core is the evaluation engine behind the Knowledge Capital Ecosystem.
 
