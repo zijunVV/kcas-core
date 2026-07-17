@@ -1,9 +1,9 @@
 ---
 name: knowledge-capital-investing
-description: Knowledge Capital Asset System (KCAS) for deciding where capital, time, attention, and resources should be allocated for long-term compounding. Use when Codex needs to evaluate public companies, private companies, startups, AI businesses, SaaS companies, acquisitions, digital products, creator businesses, personal brands, real estate projects, or other cash-generating assets by separating asset quality from investment attractiveness, scoring knowledge capital, compounding potential, valuation, reflexivity, opportunity cost, portfolio role, and capital allocation priority without short-term price prediction.
+description: Knowledge Capital Allocation System (KCAS) for deciding where capital, time, attention, and resources should be allocated for long-term compounding. Use when Codex needs to evaluate public companies, private companies, startups, AI businesses, SaaS companies, acquisitions, digital products, creator businesses, personal brands, real estate projects, or other cash-generating assets by separating asset quality from investment attractiveness, scoring knowledge capital, compounding potential, valuation, reflexivity, opportunity cost, portfolio role, and capital allocation priority without short-term price prediction.
 ---
 
-# Knowledge Capital Asset System
+# Knowledge Capital Allocation System
 
 ## Mission
 

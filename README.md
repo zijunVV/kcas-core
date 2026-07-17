@@ -2,9 +2,9 @@
 
 > *A framework for judging whether any asset — a public company, a private startup, or an AI product — deserves long-term capital, scored across nine dimensions of quality and investment attractiveness.*
 >
-> Part of the four-part **KCAS ecosystem**: **create** (KCAB OS) → **evaluate** (Core) → **research** (Research) → **allocate** (Portfolio).
+> Part of the four-part **Knowledge Capital Ecosystem** — a journey from asset observer to allocator to creator: **evaluate** (Core) → **research** (Research) → **allocate** (Portfolio) → **create** (KCAB OS).
 
-Knowledge Capital Asset System — Core
+Knowledge Capital Allocation System Core
 
 KCAS Core is the evaluation engine behind the Knowledge Capital Ecosystem.
 
