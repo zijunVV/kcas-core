@@ -18,13 +18,7 @@ It evaluates assets through the lenses of:
 
 ## What is KCAS Core?
 
-KCAS Core is NOT a stock screener.
-
-KCAS Core is NOT a portfolio tool.
-
-KCAS Core is NOT a startup evaluator.
-
-It is a universal asset evaluation engine.
+KCAS Core is a general asset evaluation engine. It complements specialized stock screeners, portfolio tools, and startup evaluation frameworks rather than replacing them.
 
 Its purpose is to answer:
 
@@ -232,7 +226,7 @@ Use $kcas-core to analyze a creator business.
 
 ## Design Principles
 
-KCAS Core rewards:
+KCAS Core prioritizes:
 
 - Knowledge capital accumulation
 - Long-term compounding
@@ -240,7 +234,7 @@ KCAS Core rewards:
 - Reflexivity
 - Capital allocation quality
 
-KCAS Core avoids:
+KCAS Core is designed to limit:
 
 - Short-term price prediction
 - Narrative chasing
